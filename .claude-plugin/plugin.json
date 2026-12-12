@@ -2,7 +2,7 @@
   "name": "breakdown-connectivity",
   "displayName": "Breakdown Connectivity",
   "version": "1.0.0",
-  "description": "Diagnose network, Internet, Wi-Fi, DNS, packet loss, latency, API, and MCP connectivity failures with Breakdown on macOS.",
+  "description": "Diagnose network, Internet, Wi-Fi, DNS, packet loss, latency, API, and MCP connectivity failures with Breakdown on macOS and Windows.",
   "author": {
     "name": "Breakdown",
     "url": "https://breakdown.live"
@@ -19,6 +19,6 @@
     "latency",
     "api connectivity",
     "mcp connectivity",
-    "macos"
+    "macos", "windows"
   ]
 }
