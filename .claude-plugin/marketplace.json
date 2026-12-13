@@ -9,7 +9,7 @@
     {
       "name": "breakdown-connectivity",
       "source": "./",
-      "description": "Diagnose network, Internet, Wi-Fi, DNS, packet loss, latency, API, and MCP connectivity failures with Breakdown on macOS.",
+      "description": "Diagnose network, Internet, Wi-Fi, DNS, packet loss, latency, API, and MCP connectivity failures with Breakdown on macOS and Windows.",
       "homepage": "https://breakdown.live/for-agents/",
       "repository": "https://github.com/PeaceCraft-LLC/breakdown-agent-connectivity",
       "license": "Apache-2.0",
@@ -23,7 +23,7 @@
         "latency",
         "api connectivity",
         "mcp connectivity",
-        "macos"
+        "macos", "windows"
       ]
     }
   ]
