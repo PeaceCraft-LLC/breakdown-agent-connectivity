@@ -3,14 +3,14 @@
   "description": "Agent integrations from Breakdown.",
   "owner": {
     "name": "Breakdown",
-    "email": "info@breakdown.live"
+    "email": "info@breakdown.cloud"
   },
   "plugins": [
     {
       "name": "breakdown-connectivity",
       "source": "./",
       "description": "Diagnose network, Internet, Wi-Fi, DNS, packet loss, latency, API, and MCP connectivity failures with Breakdown on macOS and Windows.",
-      "homepage": "https://breakdown.live/for-agents/",
+      "homepage": "https://breakdown.cloud/for-agents/",
       "repository": "https://github.com/PeaceCraft-LLC/breakdown-agent-connectivity",
       "license": "Apache-2.0",
       "category": "development",

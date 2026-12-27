@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-DOWNLOAD_URL="${BREAKDOWN_DOWNLOAD_URL:-https://breakdown.live/download/mac}"
+DOWNLOAD_URL="${BREAKDOWN_DOWNLOAD_URL:-https://breakdown.cloud/download/mac}"
 APP_PATH="${BREAKDOWN_APP_PATH:-/Applications/Breakdown/Breakdown.app}"
 BRIDGE_PATH="$APP_PATH/Contents/MacOS/BreakdownMCPBridge"
 EXPECTED_INSTALLER_SIGNER="Developer ID Installer: Joel Mulkey (J7JF4A4BQ3)"
