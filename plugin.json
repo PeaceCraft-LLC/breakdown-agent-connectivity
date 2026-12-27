@@ -1,13 +1,13 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "breakdown-connectivity",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Diagnose network, Internet, Wi-Fi, DNS, packet loss, latency, API, and MCP connectivity failures with Breakdown on macOS and Windows.",
   "author": {
     "name": "Breakdown",
-    "url": "https://breakdown.live"
+    "url": "https://breakdown.cloud"
   },
-  "homepage": "https://breakdown.live/for-agents/",
+  "homepage": "https://breakdown.cloud/for-agents/",
   "repository": "https://github.com/PeaceCraft-LLC/breakdown-agent-connectivity",
   "license": "Apache-2.0",
   "keywords": [

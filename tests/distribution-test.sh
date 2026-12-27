@@ -67,7 +67,7 @@ assert ".." not in pathlib.PurePosixPath(entry["source"]).parts
 
 for manifest in (portable, plugin):
     assert manifest["author"]["name"] == "Breakdown"
-    assert manifest["homepage"] == "https://breakdown.live/for-agents/"
+    assert manifest["homepage"] == "https://breakdown.cloud/for-agents/"
     assert manifest["repository"] == "https://github.com/PeaceCraft-LLC/breakdown-agent-connectivity"
     assert manifest["license"] == "Apache-2.0"
     assert isinstance(manifest["description"], str)

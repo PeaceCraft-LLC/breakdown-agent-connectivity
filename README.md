@@ -2,7 +2,7 @@
 
 Give AI agents local evidence for Internet, DNS, Wi-Fi, packet loss, latency, endpoint, browser, API, upload, download, MCP, and cloud-tool failures.
 
-This repository contains the public Agent Skill and setup helpers for [Breakdown](https://breakdown.live/), a network health application for Mac and Windows. Breakdown separates LAN, Internet path, and app/service health and exposes bounded evidence through a local MCP server.
+This repository contains the public Agent Skill and setup helpers for [Breakdown](https://breakdown.cloud/), a network health application for Mac and Windows. Breakdown separates LAN, Internet path, and app/service health and exposes bounded evidence through a local MCP server.
 
 ## Install
 
@@ -39,10 +39,10 @@ Breakdown requires macOS 13 or later or Windows 11 24H2 or later on x64. The app
 
 ## Links
 
-- [Download Breakdown](https://breakdown.live/download/mac)
-- [Breakdown for AI agents](https://breakdown.live/for-agents/)
-- [Privacy](https://breakdown.live/privacy/)
-- [Terms](https://breakdown.live/terms/)
+- [Download Breakdown](https://breakdown.cloud/download/mac)
+- [Breakdown for AI agents](https://breakdown.cloud/for-agents/)
+- [Privacy](https://breakdown.cloud/privacy/)
+- [Terms](https://breakdown.cloud/terms/)
 
 ## Maintainers
 

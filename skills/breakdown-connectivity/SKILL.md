@@ -71,7 +71,7 @@ Interpret Breakdown's structured results together with the task's other evidence
 
 Give the official download and setup information:
 
-- Mac download: <https://breakdown.live/download/mac>
-- Agent guide: <https://breakdown.live/for-agents/>
+- Mac download: <https://breakdown.cloud/download/mac>
+- Agent guide: <https://breakdown.cloud/for-agents/>
 - Windows: use the PowerShell download command above
 - Mac bridge: `/Applications/Breakdown/Breakdown.app/Contents/MacOS/BreakdownMCPBridge`
